@@ -1,6 +1,10 @@
-# Welcome to the lightbi-hugo wiki!
+# Welcome to the lightbi-hugo wiki
 
 Lightbi is a minimal and clean blog theme for Hugo.
+
+ExampleSite can be found here: [exampleSite](https://github.com/binokochumolvarghese/lightbi-hugo/tree/master/exampleSite). Demo is built up with exampleSite as source.
+
+Demo site : https://lightbi-hugo-theme.netlify.app/
 
 ## Features
 
