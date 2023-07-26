@@ -1,4 +1,4 @@
-# Welcome to the lightbi-hugo wiki
+# Welcome to the Lightbi Wiki
 
 Lightbi is a minimal and clean blog theme for Hugo.
 
