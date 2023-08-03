@@ -1,5 +1,4 @@
-Shortcodes
-There are two extra shortcodes provided (along with the customized figure shortcode):
+Here is the list of Shortcodes available in the theme:
 
 #### Details
 This simply adds the html5 detail attribute, supported on all modern browsers. Use it like this:
