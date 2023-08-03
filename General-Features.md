@@ -1,5 +1,3 @@
-## Features
-
 ### Syntax highlighting
 
 This theme has support for either Hugo's lightning fast Chroma, or both server side and client side highlighting. See the [Hugo docs for more](https://gohugo.io/content-management/syntax-highlighting/).
