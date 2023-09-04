@@ -37,6 +37,18 @@ redefining the content dir for each one. Check the `i18n/` folder to see all lan
     contentDir = "content/br" # Brazilian Portuguese
 ```
 
+Now you just need to create a subdir within the `content/` folder for each
+language and just put stuff inside `page/` and `post/` regular directories.
+```
+content/      content/      content/  
+└── en/       └── br/       └── ja/ 
+    ├── page/     ├── page/     ├── page/
+    └── post/     └── post/     └── post/
+
+```
+
+[Multilingual Hugo Documentation](https://gohugo.io/content-management/multilingual/)
+
 ### Self Hosted assets for GDPR / EU-DSGVO compliance
 
 With default settings, visiting to a website using Lightbi connects also to remote services like google fonts or jsdelivr to embed fonts, js and other assets.
