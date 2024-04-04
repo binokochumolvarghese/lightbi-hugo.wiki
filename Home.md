@@ -7,7 +7,7 @@ ExampleSite can be found here: [exampleSite](https://github.com/binokochumolvarg
 🌍 [Demo site](https://lightbi-hugo-theme.netlify.app/)  
 🐛 [Bug reports & Issues](https://github.com/binokochumolvarghese/lightbi-hugo/issues)  
 💡 [Questions & feature requests](https://github.com/binokochumolvarghese/lightbi-hugo/discussions)  
-📄 [Wiki](https://github.com/binokochumolvarghese/lightbi-hugo/wiki)
+📄 [Wiki](https://github.com/binokochumolvarghese/lightbi-hugo/wiki)  
 🕸️ [Websites built with Lightbi](https://github.com/binokochumolvarghese/lightbi-hugo/wiki/Websites-built-with-Lightbi)
 
 ## Quick Links
