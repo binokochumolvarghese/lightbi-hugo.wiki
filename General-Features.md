@@ -24,26 +24,38 @@ enableGitInfo = true
 ```
 ### Multilingual
 
-To allow Lightbi Hugo to go multilingual, you need to define the languages you want to use inside the `languages` parameter on `config.toml` file, also
-redefining the content dir for each one. Check the `i18n/` folder to see all languages available.
+To allow Lightbi Hugo to go multilingual, you need to define the languages you want to use inside the `languages` parameter on `hugo.toml` file, also
+redefining the content directory for each one. Check the `i18n/` folder to see all languages available.
+
+If there are multiple languages, theme will show a language switcher in the menu.
 
 ```
+DefaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
+
 [languages]
-  [languages.en] 
-    contentDir = "content/en" # English
-  [languages.ja]
-    contentDir = "content/ja" # Japanese
-  [languages.br]
-    contentDir = "content/br" # Brazilian Portuguese
+  [languages.en]
+    LanguageCode  = "en"
+    LanguageName = "English"
+    weight = 1
+    title = "English Site"
+    contentDir = "content/en"
+
+  [languages.ml]
+    LanguageCode  = "ml"
+    LanguageName = "Malayalam"
+    weight = 2
+    title = "Malayalam Site"
+    contentDir = "content/ml"
 ```
 
 Now you just need to create a subdir within the `content/` folder for each
 language and just put stuff inside `page/` and `post/` regular directories.
 ```
-content/      content/      content/  
-└── en/       └── br/       └── ja/ 
-    ├── page/     ├── page/     ├── page/
-    └── post/     └── post/     └── post/
+content/      content/         
+└── en/       └── ml/        
+    ├── page/     ├── page/      
+    └── post/     └── post/      
 
 ```
 
