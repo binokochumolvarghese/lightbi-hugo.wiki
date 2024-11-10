@@ -8,7 +8,8 @@ ExampleSite can be found here: [exampleSite](https://github.com/binokochumolvarg
 🐛 [Bug reports & Issues](https://github.com/binokochumolvarghese/lightbi-hugo/issues)  
 💡 [Questions & feature requests](https://github.com/binokochumolvarghese/lightbi-hugo/discussions)  
 📄 [Wiki](https://github.com/binokochumolvarghese/lightbi-hugo/wiki)  
-🕸️ [Websites built with Lightbi](https://github.com/binokochumolvarghese/lightbi-hugo/wiki/Websites-built-with-Lightbi)
+🕸️ [Websites built with Lightbi](https://github.com/binokochumolvarghese/lightbi-hugo/wiki/Websites-built-with-Lightbi)  
+👨‍💻 [Beta demo site](https://lightbi-beta-demo.netlify.app/en/)
 
 ## Quick Links
 - [Installation](https://github.com/binokochumolvarghese/lightbi-hugo/wiki/Installation)
